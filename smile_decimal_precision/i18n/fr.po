@@ -1,0 +1,83 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* smile_decimal_precision
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-05-15 08:50+0000\n"
+"PO-Revision-Date: 2025-05-15 08:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: smile_decimal_precision
+#: model:ir.model,name:smile_decimal_precision.model_res_currency
+msgid "Currency"
+msgstr "Devise"
+
+#. module: smile_decimal_precision
+#: model:ir.model,name:smile_decimal_precision.model_decimal_precision
+msgid "Decimal Precision"
+msgstr "Précision décimale"
+
+#. module: smile_decimal_precision
+#: model:ir.model.fields,field_description:smile_decimal_precision.field_res_currency__display_decimal_places
+msgid "Display Decimal Places"
+msgstr "Nombre de décimales affichées"
+
+#. module: smile_decimal_precision
+#: model:ir.model.fields,field_description:smile_decimal_precision.field_decimal_precision__display_digits
+msgid "Display Digits"
+msgstr "Décimales affichées"
+
+#. module: smile_decimal_precision
+#: model:ir.model.fields,field_description:smile_decimal_precision.field_res_currency__display_rounding
+msgid "Display Rounding Factor"
+msgstr "Facteur d'arrondi d'affichage"
+
+#. module: smile_decimal_precision
+#: model:ir.model.fields,help:smile_decimal_precision.field_decimal_precision__display_digits
+msgid ""
+"Number of decimals displayed. Set to Digits when Digits changes: set it "
+"after Digits to display fewer or more decimals than computed."
+msgstr ""
+"Nombre de décimales affichées. Repris de Chiffres quand Chiffres change : "
+"le définir après Chiffres pour afficher moins ou plus de décimales que "
+"calculé."
+
+#. module: smile_decimal_precision
+#: model:ir.model.fields,help:smile_decimal_precision.field_res_currency__display_rounding
+msgid ""
+"Only sets the number of decimals displayed: 0.001 displays 3 decimals, 0.05 "
+"displays 2 (amounts are not rounded to a multiple of it), 1 or more displays"
+" none. Leave 0 to use the currency decimal places."
+msgstr ""
+"Définit uniquement le nombre de décimales affichées : 0,001 affiche 3 "
+"décimales, 0,05 en affiche 2 (les montants ne sont pas arrondis à un "
+"multiple de cette valeur), 1 ou plus n'en affiche aucune. Laisser 0 pour "
+"utiliser les décimales de la devise."
+
+#. module: smile_decimal_precision
+#: model:ir.model,name:smile_decimal_precision.model_ir_qweb_field_float
+msgid "Qweb Field Float"
+msgstr "Champ flottant QWeb"
+
+#. module: smile_decimal_precision
+#: model:ir.model,name:smile_decimal_precision.model_ir_qweb_field_monetary
+msgid "Qweb Field Monetary"
+msgstr "Champ monétaire QWeb"
+
+#. module: smile_decimal_precision
+#: model:ir.model.constraint,message:smile_decimal_precision.constraint_decimal_precision_display_digits_positive
+msgid "The display digits cannot be negative."
+msgstr "Le nombre de décimales affichées ne peut pas être négatif."
+
+#. module: smile_decimal_precision
+#: model:ir.model.constraint,message:smile_decimal_precision.constraint_res_currency_display_rounding_positive
+msgid "The display rounding factor cannot be negative."
+msgstr "Le facteur d'arrondi d'affichage ne peut pas être négatif."
